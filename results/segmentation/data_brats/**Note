@@ -1,5 +1,0 @@
-Note:  Dice were recalculated from the per-slice results in nnU-Net's summary.json files. 
-nnU-Net's reported mean treats each 2D slice as a separate case, so patients with more tumor-containing slices carried more weight. 
-I instead averaged each patient's slices first and then averaged across patients, matching the patient-level unit used in the Methods and statistical tests.
-The summary files in this folder are truncated versions of nnU-Net segmentation output files for each condition, and theerefore contain the means calculated by nnU-Net.
-Full summary files were too large for inclusion in this GitHub repository.
